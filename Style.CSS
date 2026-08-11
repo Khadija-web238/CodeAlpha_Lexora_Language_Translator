@@ -1,0 +1,254 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+  background: #0A0A0A;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.container {
+  background: #171512;
+  border-radius: 14px;
+  padding: 40px 46px;
+  max-width: 780px;
+  width: 100%;
+  border: 1px solid #2A2622;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 34px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #262320;
+}
+
+.logo-mark {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 9px;
+  background: #C96A22;
+  color: #171512;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-text {
+  text-align: left;
+}
+
+h1 {
+  color: #C96A22;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+}
+
+.subtitle {
+  color: #8F8A80;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.language-selectors {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.select-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 140px;
+}
+
+.select-group label {
+  font-size: 10.5px;
+  color: #6E6A63;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #2E2A26;
+  background: #1D1B18;
+  color: #D8D3CA;
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+select:hover {
+  border-color: #454038;
+}
+
+select:focus {
+  outline: none;
+  border-color: #C96A22;
+}
+
+#swapBtn {
+  background: #1D1B18;
+  color: #C96A22;
+  border: 1px solid #2E2A26;
+  border-radius: 8px;
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+#swapBtn:hover {
+  border-color: #C96A22;
+  background: #23180d;
+  transform: rotate(90deg);
+}
+
+.text-boxes {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.text-box {
+  flex: 1;
+  min-width: 260px;
+  position: relative;
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #2A2622;
+  background: #1D1B18;
+  color: #E5E1D8;
+  font-family: 'Inter', sans-serif;
+  resize: none;
+  font-size: 14px;
+  line-height: 1.6;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+textarea::placeholder {
+  color: #5C5850;
+}
+
+textarea:focus {
+  border-color: #C96A22;
+}
+
+#outputText {
+  background: #191510;
+  padding-bottom: 42px;
+}
+
+.box-actions {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+#copyBtn, #speakBtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: transparent;
+  color: #C96A22;
+  border: 1px solid #3D3226;
+  border-radius: 6px;
+  padding: 5px 11px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#copyBtn:hover, #speakBtn:hover {
+  background: #C96A22;
+  color: #171512;
+  border-color: #C96A22;
+}
+
+#speakBtn.speaking {
+  background: #C96A22;
+  color: #171512;
+  border-color: #C96A22;
+}
+
+#speakBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#speakBtn:disabled:hover {
+  background: transparent;
+  color: #C96A22;
+  border-color: #3D3226;
+}
+
+#translateBtn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  background: #C96A22;
+  color: #171512;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+#translateBtn:hover {
+  background: #DE7A2A;
+}
+
+#translateBtn:active {
+  transform: scale(0.99);
+}
+
+#statusMsg {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 12px;
+  color: #6E6A63;
+  min-height: 16px;
+}
